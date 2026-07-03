@@ -1,25 +1,25 @@
 # templates-lab
 
-Organización dedicada a crear y mantener **plantillas de desarrollo** reutilizables: puntos de partida listos para producción que resuelven desde el día uno las decisiones que normalmente se repiten en cada proyecto nuevo.
+Organization dedicated to building and maintaining reusable **development templates**: production-ready starting points that solve, from day one, the decisions that normally get repeated on every new project.
 
-## Qué vas a encontrar acá
+## What you'll find here
 
-Cada repo de esta organización es una plantilla independiente, enfocada en un stack o tipo de proyecto, que cubre típicamente:
+Each repo in this organization is a standalone template, focused on a specific stack or project type, typically covering:
 
-- **Arquitectura** — estructura de carpetas, capas, patrones (hexagonal, monolito modular, microservicios, etc.) según el tipo de proyecto.
-- **Tooling** — linting, formateo, gestión de dependencias, pre-commit hooks.
-- **CI/CD** — pipelines base (build, test, lint, deploy) listos para adaptar.
-- **Testing** — configuración y ejemplos de tests unitarios/integración desde el arranque.
-- **Infraestructura** — Dockerfiles, IaC o manifiestos base cuando aplica (k8s, Terraform, etc.).
-- **Documentación** — convenciones de commits, guía de contribución, decisiones de arquitectura (ADRs).
+- **Architecture** — folder structure, layers, patterns (hexagonal, modular monolith, microservices, etc.) suited to the project type.
+- **Tooling** — linting, formatting, dependency management, pre-commit hooks.
+- **CI/CD** — base pipelines (build, test, lint, deploy) ready to adapt.
+- **Testing** — unit/integration test setup and examples from the start.
+- **Infrastructure** — Dockerfiles, IaC, or base manifests where applicable (k8s, Terraform, etc.).
+- **Documentation** — commit conventions, contribution guide, architecture decision records (ADRs).
 
-## Cómo usar una plantilla
+## How to use a template
 
-1. Elegí el repo que más se ajuste al proyecto que vas a arrancar.
-2. Usá "Use this template" en GitHub (o `degit`/clonado + reinit de git) para generar un repo nuevo a partir de ella.
-3. Ajustá lo específico del proyecto (nombre, dominio, variables de entorno) y arrancá.
+1. Pick the repo that best fits the project you're starting.
+2. Use "Use this template" on GitHub (or `degit`/clone + git reinit) to generate a new repo from it.
+3. Adjust the project-specific bits (name, domain, environment variables) and get started.
 
-## Convenciones
+## Conventions
 
-- Cada plantilla es autocontenida: se puede clonar y correr sin depender de otras plantillas de esta organización.
-- Los cambios de arquitectura o decisiones no triviales se documentan en el propio repo (README o carpeta `docs/adr`).
+- Each template is self-contained: it can be cloned and run without depending on other templates in this organization.
+- Non-trivial architecture changes or decisions are documented in the repo itself (README or `docs/adr` folder).
